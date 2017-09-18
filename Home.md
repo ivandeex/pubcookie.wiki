@@ -633,3 +633,17 @@ syntax: pubcookie_set_remote_user on | off
 Context: main, server, location
 
 This parameter is off by default, so that authorized user name (or a blank string, if not authorized) is stored in the $pubcookie_user Nginx variable. When this is set to "on", the user name will be additionally stored in the standard Nginx variable $remote_user.
+
+# Related Links
+
+* [Pubcookie documentation (web-archived)](http://www.pubcookie.org/docs/)
+* [Nginx 3rd party modules](http://wiki.nginx.org/3rdPartyModules)
+* [Nginx wiki](http://wiki.nginx.org/Main)
+* [Emiller's Advanced Topics In Nginx Module Development](http://www.evanmiller.org/nginx-modules-guide-advanced.html)
+* [Emiller's Guide To Nginx Module Development](http://www.evanmiller.org/nginx-modules-guide.html)
+* [Pubcookie configuration for Apache (ivandeex.com)](https://www.ivandeex.com/node/11646)
+
+# Attachments
+
+See [here](https://github.com/ivandeex/pubcookie/releases/tag/wiki-1.0).
+
